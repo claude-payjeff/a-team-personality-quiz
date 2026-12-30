@@ -58,11 +58,13 @@ We simulated 20,000 random runs and the results come out roughly even (about 20 
 ### Other touches
 
 - After every answer, a team member reacts with a one-liner (48 in total), so it feels like the team is watching you.
-- There's a "Team on the couch" section with each character's psychological profile: core drive, how they operate, behaviour under pressure, blind spot, and a Big Five style sketch.
+- **Character profiles** (core drive, how they operate, behaviour under pressure, blind spot and a Big Five style sketch) open from the result: under "You and the team", each character's match bar opens their full profile.
 - **Illustrated portraits** (`img/hannibal.jpg`, `face.jpg`, `murdock.jpg`, `ba.jpg`) are flat-colour poster-style illustrations, one per character. They're reused three ways: as file photos pinned in a row in the hero scene, as round face crops in the reaction bubbles (`FY` in the script sets where each face sits), and as the photo on the result and the profile cards. To use other art, replace the four files with the same names. Portrait-shaped images work best.
 - Military dossier styling (olive drab, manila folder, stencil type, red stamp) and a black van with a red stripe, mid-jump.
-- **Built for phones first.** On a phone, the scene and title shrink once the quiz starts, so the question and all four answers fit on screen. Back and Next sit in a bar pinned to the bottom, within thumb reach. Tapping an answer brings the reaction into view and gives a tiny vibration where the phone supports it. The profiles become swipeable cards. Tested at 320, 360 and 390px wide.
-- Dark mode and full keyboard support.
+- **Built for phones first.** On a phone, the scene and title shrink once the quiz starts, so the question and all four answers fit on screen. Back and Next sit in a bar pinned to the bottom, within thumb reach. Tapping an answer brings the reaction into view and gives a tiny vibration where the phone supports it. Tested at 320, 360 and 390px wide.
+- **Page structure.** Each screen has one job: briefing, then quiz, then result. Anything secondary opens on demand in tap-to-open sections: "Who's on the team?" on the briefing, and the team comparison and "How this works" on the result. The result puts the most important things first: who you are and your match percentage, then the joke, what it says about you, your traits and your strengths. The comparison and the method come last. On phones, Retake and Copy result sit in a bar pinned to the bottom of the screen, like Back and Next during the quiz.
+- **Progress is saved** on the device, so a reload or a closed tab picks up where you left off.
+- **Keyboard:** A–D or 1–4 picks an answer and Enter moves on (a hint shows on desktop). Dark mode is supported.
 
 ## Changing it
 
