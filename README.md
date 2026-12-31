@@ -64,7 +64,12 @@ We simulated 20,000 random runs and the results come out roughly even (about 20 
 - **Built for phones first.** On a phone, the scene and title shrink once the quiz starts, so the question and all four answers fit on screen. Back and Next sit in a bar pinned to the bottom, within thumb reach. Tapping an answer brings the reaction into view and gives a tiny vibration where the phone supports it. Tested at 320, 360 and 390px wide.
 - **Page structure.** Each screen has one job: briefing, then quiz, then result. Anything secondary opens on demand in tap-to-open sections: "Who's on the team?" on the briefing, and the team comparison and "How this works" on the result. The result puts the most important things first: who you are and your match percentage, then the joke, what it says about you, your traits and your strengths. The comparison and the method come last. On phones, Retake and Copy result sit in a bar pinned to the bottom of the screen, like Back and Next during the quiz.
 - **Progress is saved** on the device, so a reload or a closed tab picks up where you left off.
+- **Sharing:** "Share result" opens a panel with WhatsApp (the full message, via `wa.me`), Messenger, Copy message, and the phone's own share menu where there is one. Messenger can only share a link, not text: on phones it opens the Messenger app with the quiz link and copies your result so you can paste it in, and on computers it copies the message and opens messenger.com. Link-preview tags and `img/share.jpg` make the link show as a card.
 - **Keyboard:** A–D or 1–4 picks an answer and Enter moves on (a hint shows on desktop). Dark mode is supported.
+
+## Working on it with AI agents
+
+`AGENTS.md` explains the code layout and the rules to keep (mobile first, no build step, fair scoring) for Codex, Cursor, Claude Code and similar tools. `CLAUDE.md` points Claude Code to the same file.
 
 ## Changing it
 
